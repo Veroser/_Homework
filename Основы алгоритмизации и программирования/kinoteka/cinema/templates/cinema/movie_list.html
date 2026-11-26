@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кинотека</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <main>
+        <h1>Кинотека</h1>
+
+        <p class="links">
+            <a href="{% url 'add_movie' %}">Добавить фильм</a>
+            <a href="{% url 'add_director' %}">Добавить режиссёра</a>
+            <a href="{% url 'add_genre' %}">Добавить жанр</a>
+        </p>
+
+        <ul class="movies">
+            {% for movie in movies %}
+                <li>{{ movie.title }} ({{ movie.year }}) — {{ movie.director.name }}</li>
+            {% empty %}
+                <li>Фильмов пока нет</li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>

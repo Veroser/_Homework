@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+main {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+h1 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.links a {
+    margin-right: 16px;
+}
+
+.movies li {
+    margin-bottom: 6px;
+}
+
+.field {
+    margin-bottom: 14px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+.field input,
+.field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+}
+
+.field.invalid input,
+.field.invalid select {
+    border-color: #d00;
+    background: #fff0f0;
+}
+
+.error {
+    color: #d00;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    background: #2b6cb0;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
